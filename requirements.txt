@@ -1,0 +1,8 @@
+python-telegram-bot==20.1
+pydantic
+requests
+schedule
+sqlite3
+pandas
+matplotlib
+ollama
